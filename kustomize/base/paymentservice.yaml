@@ -43,7 +43,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservice:v0.10.7
+        image: us-central1-docker.pkg.dev/genai-demos-391416/online-boutique/paymentservice:v0.10.7-cve-2026-111497@sha256:b0d0f29d7eb3a7ec5979bea0cefc1a845ea07ed1e086197e034dbdc9d393cddc
         ports:
         - containerPort: 50051
         env:

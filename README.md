@@ -29,6 +29,8 @@ In this demo environment, **Online Boutique** runs on a GKE Autopilot cluster (`
 - **Custom Images**:
   - `us-central1-docker.pkg.dev/genai-demos-391416/online-boutique/frontend:jwt-demo`
   - `us-central1-docker.pkg.dev/genai-demos-391416/online-boutique/checkoutservice:jwt-demo`
+  - `us-central1-docker.pkg.dev/genai-demos-391416/online-boutique/adservice:v0.10.7-cve-2026-111497` (patched for CVE-2026-111497)
+  - `us-central1-docker.pkg.dev/genai-demos-391416/online-boutique/paymentservice:v0.10.7-cve-2026-111497` (patched for CVE-2026-111497)
 - **Kubernetes Secret**: `checkout-jwt-secret` (key: `JWT_AUTH_TOKEN`)
 
 ---
